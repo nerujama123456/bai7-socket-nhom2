@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/36284892/README.md)
 # BÀI 07 – SOCKET | NHÓM 02 – BT02 (MyNetTools)
 
 ## 1. Tham số của Nhóm 02
